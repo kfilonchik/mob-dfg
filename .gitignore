@@ -83,7 +83,7 @@ profile_default/
 ipython_config.py
 
 /data
-/output
+/figures
 .amlignore
 .amlignore.amltmp
 # pyenv
